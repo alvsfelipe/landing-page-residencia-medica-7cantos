@@ -2176,7 +2176,7 @@
     "quartos": 1,
     "banheiros": 1,
     "suites": 1,
-    "vagas": 1,
+    "vagas": 0,
     "url_imovel": "https://www.7cantos.com/imovel/56010",
     "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1763559469_24c781af59cb87758fd6ba08da7f0097.jpg",
     "fotos": [
@@ -2654,7 +2654,7 @@
     "uf": "SP",
     "cep": "04535-008",
     "endereco": "Rua João Cachoeira, 1720",
-    "aluguel": 3000,
+    "aluguel": 2900,
     "condominio": 600,
     "iptu": 123.82,
     "area": 30,
