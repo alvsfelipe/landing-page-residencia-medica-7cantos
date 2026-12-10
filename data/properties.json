@@ -2017,7 +2017,7 @@
     "uf": "SP",
     "cep": "04550-081",
     "endereco": "Rua Cabo Verde, 350",
-    "aluguel": 2900,
+    "aluguel": 2750,
     "condominio": 600,
     "iptu": 0,
     "area": 27,
@@ -2944,38 +2944,6 @@
     "coordinates": {
       "latitude": -23.5939133,
       "longitude": -46.6381629
-    }
-  },
-  {
-    "id": "56598",
-    "bairro": "Brooklin",
-    "cidade": "São Paulo",
-    "uf": "SP",
-    "cep": "04555-000",
-    "endereco": "Avenida Santo Amaro, 3131",
-    "aluguel": 3400,
-    "condominio": 830,
-    "iptu": 12,
-    "area": 33,
-    "quartos": 1,
-    "banheiros": 1,
-    "suites": 0,
-    "vagas": 1,
-    "url_imovel": "https://www.7cantos.com/imovel/56598",
-    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646072_4fc0b342c805f97b23c2470feab9456c.jpg",
-    "fotos": [
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646072_4fc0b342c805f97b23c2470feab9456c.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646089_4b7e8b5870180bbb5ae724702b1b412e.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646080_b9f46beedad892bb94f5521103d369c4.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646086_78722dd20e3afc9106da3e395c71bd09.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646083_9458f1cad6134dbaac5fc35409ed37b5.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646092_0680f90c2706b960347a4ad39d192f16.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646094_2f245f72db00ea76ac7cb4b516508b47.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786646097_c646d30339ed8d61a11e9b739fa98327.jpg"
-    ],
-    "coordinates": {
-      "latitude": -23.6122715,
-      "longitude": -46.677541
     }
   },
   {
