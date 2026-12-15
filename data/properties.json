@@ -2648,6 +2648,37 @@
     }
   },
   {
+    "id": "56992",
+    "bairro": "Itaim Bibi",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "04536-000",
+    "endereco": "Rua Jerônimo da Veiga, 155",
+    "aluguel": 2800,
+    "condominio": 600,
+    "iptu": 0,
+    "area": 30,
+    "quartos": 1,
+    "banheiros": 1,
+    "suites": 0,
+    "vagas": 0,
+    "url_imovel": "https://www.7cantos.com/imovel/56992",
+    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275778_b84d81ae581f588ea18f9adc93914a02.jpg",
+    "fotos": [
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275778_b84d81ae581f588ea18f9adc93914a02.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275783_4522f979c1324f6eafc5b03937a78d94.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275662_7f732a246774a68cfb5cc179b497d3da.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275787_ac44454c2ece0cc1c6ca80fd325148dc.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275792_3d054748ff2eac0e04168fc6cd7c328a.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275797_de146f0b8a4a6076640f15868797e23f.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797275801_d69d616e2199fbfa8539fca489e6b812.jpg"
+    ],
+    "coordinates": {
+      "latitude": -23.5814581,
+      "longitude": -46.6804609
+    }
+  },
+  {
     "id": "56959",
     "bairro": "Itaim Bibi",
     "cidade": "São Paulo",
@@ -2678,6 +2709,75 @@
     "coordinates": {
       "latitude": -23.5955097,
       "longitude": -46.67448
+    }
+  },
+  {
+    "id": "56994",
+    "bairro": "Santo Amaro",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "01311-000",
+    "endereco": "Avenida Morumbi, 8714",
+    "aluguel": 2800,
+    "condominio": 600,
+    "iptu": 0,
+    "area": 30,
+    "quartos": 1,
+    "banheiros": 1,
+    "suites": 0,
+    "vagas": 0,
+    "url_imovel": "https://www.7cantos.com/imovel/56994",
+    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1797279990_c57b74bc5c58e2ac05659ec4e1833e9d.jpg",
+    "fotos": [
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797279990_c57b74bc5c58e2ac05659ec4e1833e9d.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797279995_cfe01b2444c6dd873decdbcb29047f4a.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797279999_1cab8d10aeb7aae31476a5997a57cfe6.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280003_ef0c28b2bbfb543baf6d57dff1ac472f.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280006_5e375231a1b419f20b5244127d75bd1b.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280010_cd978d6af1804198dbfd6b20d8969f87.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280013_bbe395f51f4c62af36e07e1d2f2d6043.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280016_b0b8ac2dc49bd632b06fbc8f4e9a00a5.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280019_e10c93e50800dc6cd0e7b532b4a57084.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280024_7a1b88ff1944e36038193f512bd0f2a0.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797280029_126159ac0d0237e0aaf529210a5b2a78.jpg"
+    ],
+    "coordinates": {
+      "latitude": -23.6227081,
+      "longitude": -46.6869516
+    }
+  },
+  {
+    "id": "56993",
+    "bairro": "Santo Amaro",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "01311-000",
+    "endereco": "Avenida Morumbi, 8714",
+    "aluguel": 2800,
+    "condominio": 600,
+    "iptu": 0,
+    "area": 30,
+    "quartos": 1,
+    "banheiros": 1,
+    "suites": 0,
+    "vagas": 0,
+    "url_imovel": "https://www.7cantos.com/imovel/56993",
+    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278664_5a79ef1ac319f74eff6f661d88f7114c.jpg",
+    "fotos": [
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278664_5a79ef1ac319f74eff6f661d88f7114c.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278675_bbe89240030a8162f98450bfc1957d16.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278683_31080e7aa251aed1513b66ea5e5643ed.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278692_ea7ca4964fc3829bce55a2f622b692b8.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278699_6abc138fbe9a71f3d86fc93d1ddde7ed.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278702_67527ba9e726d1869c93737c3442d68f.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278705_3347081caf804542a841de60b9c9cb34.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278708_00a7be78f60c7c0745ff561e541b99ee.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278711_e3fdcc78c7bf512798356a211fc272db.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797278714_f6426319705d4d1a9ac551586ae4f9a2.jpg"
+    ],
+    "coordinates": {
+      "latitude": -23.6227081,
+      "longitude": -46.6869516
     }
   },
   {
