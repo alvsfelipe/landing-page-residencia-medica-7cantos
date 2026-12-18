@@ -1075,8 +1075,8 @@
     "uf": "SP",
     "cep": "04582-030",
     "endereco": "Rua Godói Colaço, 575",
-    "aluguel": 3200,
-    "condominio": 398.26,
+    "aluguel": 3000,
+    "condominio": 306.4,
     "iptu": 73.73,
     "area": 26,
     "quartos": 1,
@@ -2648,6 +2648,79 @@
     }
   },
   {
+    "id": "57007",
+    "bairro": "Itaim Bibi",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "04538-132",
+    "endereco": "Avenida Brigadeiro Faria Lima, 4540",
+    "aluguel": 5500,
+    "condominio": 800,
+    "iptu": 200,
+    "area": 30,
+    "quartos": 1,
+    "banheiros": 1,
+    "suites": 0,
+    "vagas": 0,
+    "url_imovel": "https://www.7cantos.com/imovel/57007",
+    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540683_df409aeaca271ca935a974c4548cb562.jpg",
+    "fotos": [
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540683_df409aeaca271ca935a974c4548cb562.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540690_e59134b390c5d2119b32b77616ea4f4f.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540694_0c601c847a2272ed08f9b419ab66424c.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540698_31e7595c86768c9879283dcb64e75d05.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540702_8e3b1bf9b54e3be1dd00b746745bee18.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540705_5177058685825ccdc518d6366b9a754f.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540709_29858b38635f4bf097716300f51a6aa1.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540713_23e0b7de19fa5b83b67ea9d7ef81e612.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540719_0fc86b9181e7fdbf813acc387462d175.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540723_3d1d555db83121d712f21f33842b17f0.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540727_1fc4d5df2633fff9cb0b9d245bb7a1bc.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540731_488ee517b5d2f6d2bdd511e5d8271754.jpg"
+    ],
+    "coordinates": {
+      "latitude": -23.5955387,
+      "longitude": -46.6802518
+    }
+  },
+  {
+    "id": "57006",
+    "bairro": "Itaim Bibi",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "04538-132",
+    "endereco": "Avenida Brigadeiro Faria Lima, 4540",
+    "aluguel": 6000,
+    "condominio": 800,
+    "iptu": 200,
+    "area": 30,
+    "quartos": 1,
+    "banheiros": 1,
+    "suites": 0,
+    "vagas": 0,
+    "url_imovel": "https://www.7cantos.com/imovel/57006",
+    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540307_894883ce9767c032e48c271c68c432fc.jpg",
+    "fotos": [
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540307_894883ce9767c032e48c271c68c432fc.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540314_d226ea1a7775a6257a916410a659269f.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540317_25ebe0f26a63726e3c349d82c5b1e1ed.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540321_f3da2aacbf699e34ecc84efd38c91be2.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540324_4cafdef461ee2e1604f085d5c71c6c7d.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540328_d499151f595bcbe3d5d13bea1a386d0f.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540331_9c38786d1de424e867a209ba72a14503.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540336_7d89df134b54bddb9fb7ac9135549c2d.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540340_fcb2997dc775b5e420246d0b7ac916f9.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540346_c78fbac2a43b1b56f186ec1d9259f6d2.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540350_2711c1193cfc8d14f038a9567d74eadd.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540360_c4c211ed105d846dad82541a82b82ee2.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797540365_c83c55c9e01c5a2890fc6e52e8e6bf35.jpg"
+    ],
+    "coordinates": {
+      "latitude": -23.5955387,
+      "longitude": -46.6802518
+    }
+  },
+  {
     "id": "56992",
     "bairro": "Itaim Bibi",
     "cidade": "São Paulo",
@@ -3001,6 +3074,45 @@
     "coordinates": {
       "latitude": -23.5939133,
       "longitude": -46.6381629
+    }
+  },
+  {
+    "id": "57005",
+    "bairro": "Vila Olímpia",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "04552-030",
+    "endereco": "Rua Chilon, 184",
+    "aluguel": 6000,
+    "condominio": 1000,
+    "iptu": 300,
+    "area": 30,
+    "quartos": 1,
+    "banheiros": 1,
+    "suites": 0,
+    "vagas": 0,
+    "url_imovel": "https://www.7cantos.com/imovel/57005",
+    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539614_a670ed45da277ba1fc1fd00ce9f91da3.jpg",
+    "fotos": [
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539614_a670ed45da277ba1fc1fd00ce9f91da3.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539620_a1707fcaabe09e77f45c0084e7bad7a3.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539626_e6c4eb5e960f543e4754266daf2111f3.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539631_cd45597c0f845228402130dd599e4e45.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539636_83c26bb2a75596dac062105040f9afea.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539641_cc40507e1f00ee52de7e0827892fd2a0.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539646_b9b84eef506ae6751088038cd70012af.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539652_c0f3405b90a80ce7a1efa21473a4cf23.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539656_86ceac136ac959728e0455830a819a74.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539660_4ff01c5d50a8a2a2440d03b7bdc96087.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539665_fcd24d983669dd778714bd6392730e2b.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539669_66fa0978a1c4765078fb1728ef9ecf2b.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539673_de9e964a518b7c918195158a30e920b0.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539679_195443f38e7d896cda7f2ffe1fa7fa07.jpg",
+      "https://7cantos.s3.sa-east-1.amazonaws.com/image1797539683_524673a9204eb1efa6ba5c388b3b93af.jpg"
+    ],
+    "coordinates": {
+      "latitude": -23.5935572,
+      "longitude": -46.6816737
     }
   },
   {
