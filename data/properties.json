@@ -773,51 +773,6 @@
     }
   },
   {
-    "id": "56627",
-    "bairro": "Brooklin",
-    "cidade": "São Paulo",
-    "uf": "SP",
-    "cep": "04582-030",
-    "endereco": "Rua Godói Colaço, 575",
-    "aluguel": 2600,
-    "condominio": 400,
-    "iptu": 0,
-    "area": 26,
-    "quartos": 1,
-    "banheiros": 1,
-    "suites": 0,
-    "vagas": 0,
-    "url_imovel": "https://www.7cantos.com/imovel/56627",
-    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367685_445ab7ca6a2b74fedb61f224753e89a7.jpg",
-    "fotos": [
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367685_445ab7ca6a2b74fedb61f224753e89a7.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367698_aaf04eaad39e79d37f0fc9063471714b.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367702_c1ec3dd10347bc7aacc36b405d133e72.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367707_f5bc97d987980f52ff6a8a3084a9b9fa.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367712_866fd0a36bd21f246daf7b414019658d.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367716_99abbc840977864327384edadad19060.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367720_5019a5ad5fa36f0223bacb45bcb3968f.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1786367724_07dd1473128497fdb48312937fd2f84a.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343216_3bbfee41b690604c62526ac56a8524df.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343218_12fcf80cec72e4ec5ef7d71de98c4f71.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343221_a407558bd70bd39c927cc8bbe8124da4.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343224_90948c1c5009b29a8457f9e22860f8f4.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343226_5d728125a1a479eb2c6df137e7b7eefa.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343229_c7a4775da2557702008a197faabce7b2.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343232_e179042f0b20a435e1c352ad952143d0.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343234_652740eb9a7fc194b8c128cdcd6ef62c.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343237_13df5cc94e45ca36e005e0a6c30f5fbf.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343241_24fb19563ed660e3e0d16cc9284efb03.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343246_eab74c17153b1cc9448c1d40bddb807c.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343250_2e5ea1040222327900ebd9dc621e9703.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343253_b5ef6166a4ad6be732ed16f82505087c.jpg"
-    ],
-    "coordinates": {
-      "latitude": -23.6162975,
-      "longitude": -46.6890346
-    }
-  },
-  {
     "id": "56541",
     "bairro": "Brooklin",
     "cidade": "São Paulo",
@@ -904,49 +859,6 @@
     "coordinates": {
       "latitude": -23.6162975,
       "longitude": -46.6890346
-    }
-  },
-  {
-    "id": "56397",
-    "bairro": "Brooklin",
-    "cidade": "São Paulo",
-    "uf": "SP",
-    "cep": "04582-030",
-    "endereco": "Rua Godói Colaço, 575",
-    "aluguel": 2250,
-    "condominio": 306.4,
-    "iptu": 91.22,
-    "area": 26,
-    "quartos": 1,
-    "banheiros": 1,
-    "suites": 0,
-    "vagas": 0,
-    "url_imovel": "https://www.7cantos.com/imovel/56397",
-    "foto": "https://7cantos.s3.sa-east-1.amazonaws.com/image1777476497_6a3b9bbf3148e762e650f045d59e04c3.jpg",
-    "fotos": [
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1777476497_6a3b9bbf3148e762e650f045d59e04c3.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1777476500_e9c63de2af0804fc7b45cd7d52667fa4.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1777476504_b382ec7a1f126f6202d25f4d1de00ee3.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1777476507_a75473c3677500a7308445c475f34662.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1777476511_bfd348379c8cfce196fe929805ddf5a4.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1777476514_0e172deb817fe20a9ee0891bbc78cde7.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343946_a8f16781cec122bfe3a61c32e6bcb43b.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343951_082e556966831170bb284e94b658ca03.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343957_09516a725b2b154df1bbff4a67b07ca8.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343962_c9057654289e927bbe4adee6acc8fa72.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343966_04931aba7cebaa51aaff5a0bc75f4dd7.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343970_8b119e809c694fb87d483b65c8a7cd5d.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343978_06c7f73eeb86f575b813bbcf91ff48e7.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343982_ba7a3fd8880cb082d803eec181ec1503.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343986_bcb6f00d867f7d7d8532e93fe2c58086.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343990_a38f42c34716f8a23fe404158441ddc5.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343994_63755842137bfdd1930a55797926c026.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790343998_8850cf93ba253429002f653d4bf8d0f4.jpg",
-      "https://7cantos.s3.sa-east-1.amazonaws.com/image1790344003_e9d275f8529e294e9847b0d3607d73df.jpg"
-    ],
-    "coordinates": {
-      "latitude": -23.6181807,
-      "longitude": -46.6904156
     }
   },
   {
